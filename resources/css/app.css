@@ -1,0 +1,120 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+    .brand-logo {
+        @apply inline-flex items-center gap-0 text-gray-900 no-underline;
+    }
+
+    .brand-logo-mark {
+        @apply inline-flex shrink-0 items-center justify-center text-2xl leading-none text-[#D4AF37];
+    }
+
+    .brand-logo-text {
+        @apply text-xl font-extrabold tracking-tight text-gray-950;
+    }
+
+    .btn {
+        @apply inline-flex min-h-10 w-full items-center justify-center gap-2 whitespace-nowrap rounded-lg border border-transparent px-4 py-2 text-sm font-semibold leading-5 shadow-sm transition-all duration-200 ease-in-out focus:outline-none focus:ring-2 focus:ring-offset-2 disabled:pointer-events-none disabled:opacity-60 sm:w-auto;
+    }
+
+    .btn:hover {
+        @apply -translate-y-0.5 shadow-md;
+    }
+
+    .btn:active {
+        @apply translate-y-0 shadow-sm;
+    }
+
+    .btn-sm {
+        @apply min-h-8 px-3 py-1.5 text-xs;
+    }
+
+    .btn-primary {
+        @apply bg-[#D4AF37] text-white hover:bg-[#B8962E] focus:ring-[#D4AF37];
+    }
+
+    .btn-edit {
+        @apply bg-[#3B82F6] text-white hover:bg-[#2563EB] focus:ring-[#3B82F6];
+    }
+
+    .btn-danger,
+    .btn-delete {
+        @apply bg-[#EF4444] text-white hover:bg-[#DC2626] focus:ring-[#EF4444];
+    }
+
+    .btn-success {
+        @apply bg-[#10B981] text-white hover:bg-[#059669] focus:ring-[#10B981];
+    }
+
+    .btn-warning {
+        @apply bg-[#F59E0B] text-white hover:bg-[#D97706] focus:ring-[#F59E0B];
+    }
+
+    .btn-secondary {
+        @apply bg-[#6B7280] text-white hover:bg-[#4B5563] focus:ring-[#6B7280];
+    }
+
+    .btn-group {
+        @apply flex flex-col gap-2 sm:flex-row sm:flex-wrap sm:items-center;
+    }
+
+    .btn-icon::before {
+        @apply inline-flex h-4 w-4 shrink-0 items-center justify-center text-base leading-none;
+    }
+
+    .btn-add::before {
+        content: "+";
+    }
+
+    .btn-save::before {
+        content: "\2713";
+    }
+
+    .btn-edit-icon::before {
+        content: "\270E";
+    }
+
+    .btn-delete-icon::before {
+        content: "\2715";
+    }
+
+    .btn-view::before {
+        content: "\25C9";
+    }
+
+    .btn-filter::before {
+        content: "\25BE";
+    }
+
+    .app-main-content {
+        @apply overflow-x-hidden;
+    }
+
+    .app-main-content .bg-white:has(table) {
+        @apply overflow-x-auto;
+    }
+
+    .app-main-content table {
+        @apply w-full min-w-[42rem];
+    }
+
+    .app-main-content th,
+    .app-main-content td {
+        @apply align-top;
+    }
+
+    .app-main-content input,
+    .app-main-content select,
+    .app-main-content textarea {
+        @apply max-w-full text-base sm:text-sm;
+    }
+
+    .app-main-content .max-w-2xl,
+    .app-main-content .max-w-3xl,
+    .app-main-content .max-w-4xl,
+    .app-main-content .max-w-7xl {
+        @apply w-full;
+    }
+}
